@@ -1,0 +1,628 @@
+
+
+/* ベース（スマホ） */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f8f6f4;
+
+
+
+}
+
+section {
+  padding: 100px 10px;
+  text-align: center;
+
+}
+
+.dm h3 {
+  font-size: 20px;
+margin: 10px;
+}
+
+.dm h1 {
+  font-size: 10px;
+}
+
+.dm p {
+  font-size: 20px;
+}
+
+
+
+
+
+.fv {
+  padding: 40px 10px;
+  background: #f7f1ff;
+ box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+border-radius: 20px;
+}
+
+.fv h1 {
+ margin-top: 70px;
+    margin-bottom: 16px;
+ font-size:28px;
+    font-weight: 600;
+  color: rgb(20, 20, 20);
+}
+
+
+.fv p {
+  font-size: 18px; 
+color: rgb(5, 5, 5);
+  margin-bottom: 24px;
+}
+
+
+.fv a  {
+   display: inline-block;
+   
+   margin-bottom: 30px;
+  margin-top: 20px;
+  
+  font-size: 19px;
+ background: linear-gradient(135deg, #c58fff, #a855f7);
+  color: #fff;
+  padding: 24px 30px;
+  border-radius: 999px;
+  font-weight: bold;
+  box-shadow: 0 10px 25px rgba(168,85,247,0.4);
+
+ transform: translateY(-3px);
+}
+
+.worries {
+  background: linear-gradient(180deg, #ffffff 0%, #f9f6fd 100%);
+  padding: 40px 20px;
+  margin: 64px 16px;
+  box-shadow: 0 12px 32px rgba(65, 35, 148, 0.06);
+  border: 1px solid #eee;
+  border-radius: 16px;
+}
+
+.worries h2 {
+color: rgb(0, 0, 0);
+padding: 10px 16px;
+font-size: 28px;
+
+}
+.worries li {
+  font-size: 18px;
+  margin-bottom: 16px;
+color: rgb(12, 12, 12);
+}
+
+.solution {
+    background: linear-gradient(180deg, #ffffff 0%, #f9f6fd 100%);
+  padding: 40px 20px;
+  margin: 64px 16px;
+  box-shadow: 0 12px 32px rgba(65, 35, 148, 0.06);
+  border: 1px solid #eee;
+  border-radius: 16px;
+}
+
+.solution h2 {
+  margin-top: 1px;  
+  font-size: 24px;
+ padding: 20px 16px;
+margin-bottom: 20px;
+}
+
+.solution-items p {
+font-size: 24px;
+}
+
+.aboutus{
+      background: linear-gradient(180deg, #ffffff 0%, #f9f6fd 100%);
+  padding: 40px 20px;
+  margin: 64px 16px;
+  box-shadow: 0 12px 32px rgba(65, 35, 148, 0.06);
+  border: 1px solid #eee;
+  border-radius: 16px;
+}
+
+.aboutus  h3 {
+  font-size: 28px;
+font-weight: 500px;
+}
+ 
+.aboutus p {
+  padding: 10px;
+  font-size: 19px;
+ margin-bottom: 24px;
+  font-weight: 300px;
+ 
+  line-height: 1.5;
+}
+
+.results {
+ background: linear-gradient(180deg, #ffffff 0%, #f9f6fd 100%);
+  padding: 40px 20px;
+  margin: 64px 16px;
+  box-shadow: 0 12px 32px rgba(65, 35, 148, 0.06);
+  border: 1px solid #eee;
+  border-radius: 16px;
+}
+
+.results h2 {
+  font-size: 26px;
+margin-bottom: 20px;
+}
+
+
+.results .note {
+  font-size: 18px;
+  color: #e91e1e;
+  margin-bottom: 30px;
+}
+
+.result-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.before, .after {
+  width: 140px;
+  height: 190px;
+  background-color: #c2bcbc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+border-radius: 5px;
+}
+
+.price {
+   background: linear-gradient(180deg, #ffffff 0%, #faf6ff 100%);
+  padding: 40px 20px;
+  margin: 64px 16px;
+  box-shadow: 0 12px 32px rgba(65, 35, 148, 0.06);
+  border: 1px solid #eee;
+  border-radius: 16px;
+}
+
+.price-main {
+  font-size: 20px;
+font-weight: 550;
+
+}
+
+.price-sub {
+  font-size: 19px;
+padding: 5px;
+}
+
+.price-reason {
+  font-size: 19px;
+padding: 5px;
+
+}
+
+.price-note {
+  font-size: 17px;
+padding: 5px;
+font-weight: 600;
+
+}
+
+
+
+
+.warning {
+     background: linear-gradient(180deg, #ffffff 0%, #f9f6fd 100%);
+  padding: 40px 20px;
+  margin: 64px 16px;
+  box-shadow: 0 12px 32px rgba(65, 35, 148, 0.06);
+  border: 1px solid #eee;
+  border-radius: 16px;
+}
+
+.warning li {
+font-size: 17px;
+ margin-bottom: 16px;
+
+}
+
+.warning h3 {
+  margin-top: 20px;  
+  font-size: 20px;
+}
+.faq {
+  padding: 10px 16px;
+
+  margin: 10px 16px;
+}
+.faq h2 {
+  font-size: 27px;
+}
+
+.faq-item {
+  background: linear-gradient(180deg, #fff5ff 0%, #fdeff9 100%);
+  padding: 40px 20px;
+  
+  margin-bottom: 20px;   /* ← Q&A間のすきまはここで調整 */
+ margin-top: 30px;
+  box-shadow: 0 12px 32px rgba(65, 35, 148, 0.06);
+  border: 1px solid #eee;
+  border-radius: 16px;
+}
+
+
+
+.faq-item h3 {
+  font-size: 22px;
+}
+
+.faq-item p {
+  font-size: 18px;
+font-weight: 470;
+}
+
+
+.shop-info {
+       background: linear-gradient(180deg, #ffffff 0%, #f5f0fc 100%);
+  padding: 40px 20px;
+  margin: 64px 16px;
+margin-top: 10px;
+  box-shadow: 0 12px 32px rgba(65, 35, 148, 0.06);
+  border: 1px solid #eee;
+  border-radius: 16px;
+}
+
+
+.shop-info h2 {
+font-size: 30px;
+}
+
+.shop-info p {
+  font-size: 18px;
+line-height: 13px;
+font-weight: 500;
+
+
+}
+
+.cta-last {
+background: linear-gradient(180deg, #ffffff 0%, #f9f6fd 100%);
+  padding: 40px 20px;
+  margin: 64px 16px;
+  box-shadow: 0 12px 32px rgba(65, 35, 148, 0.06);
+  border: 1px solid #eee;
+  border-radius: 16px;
+}
+
+
+
+.cta-last p {
+  font-size: 18px;
+padding-left: 20px;
+  line-height: 1.6;
+font-weight: 700px;
+  }
+
+.cta-last h3 {
+  margin-bottom: 50px;
+margin-top: 10px;
+font-size: 20px;
+}
+
+.safety p {
+  font-weight:600;
+font-size: 19px;
+}
+
+
+
+
+
+
+
+
+p {
+  margin-top: 10px;
+
+}
+
+
+
+
+
+.item p {
+padding: 10px 20px;
+font-size: 18px;
+  list-style-position: inside;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+
+
+.btn {
+   display: inline-block;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  font-size: 19px;
+ background: linear-gradient(135deg, #c58fff, #b273ee);
+  color: #fff;
+  padding: 20px 29px;
+  border-radius: 999px;
+  font-weight: bold;
+  box-shadow: 0 5px 30px rgba(168,85,247,0.4);
+ letter-spacing: 0.04em;
+}
+
+
+
+
+
+ul {
+  list-style-position: inside;
+  padding: 0;
+  margin: 0;
+}
+
+h2 {font-weight: 600;
+  letter-spacing: 0.05em;
+
+}
+
+p, li { font-weight: 500; color: #272626; }
+
+
+
+@media (min-width: 769px) {
+
+  /* 全体のレイアウトをPC幅にする */
+  body {
+    background: #faeaf0;
+  }
+
+  section {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 120px 40px;
+  }
+
+  /* 各カード系をちゃんとした横幅に */
+  .fv,
+  .worries,
+  .solution,
+  .aboutus,
+  .results,
+  .price,
+  .warning,
+  .faq,
+  .shop-info,
+  .cta-last {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* ヒーロー（ファーストビュー） */
+  .fv {
+    padding: 100px 80px;
+    border-radius: 32px;
+  }
+
+  .fv h1 {
+    font-size: 56px;
+    line-height: 1.3;
+    margin-top: 0;
+    margin-bottom: 32px;
+  }
+
+  .fv p {
+    font-size: 25px;
+    line-height: 1.7;
+  }
+
+  .fv a {
+    font-size: 22px;
+    padding: 28px 60px;
+  }
+
+  /* 見出し */
+  h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+
+.worries li {
+  text-align: center;
+font-size: 21px;
+font-weight: 450;
+}
+
+.solution h3 {
+  font-size: 25px;
+}
+
+.solution p {
+  font-size: 22px;
+font-weight: 450;
+
+}
+
+.aboutus p {
+  font-size: 22px;
+padding: px 20px;
+}
+
+.results .note {
+  font-size: 21px;
+}
+
+.price-main {
+  font-size: 24px;
+}
+
+.price-sub {
+  font-size: 24px;
+}
+
+.price-reason {
+  font-size: 24px;
+}
+
+.price-note {
+  font-size: 20PX;
+font-weight: 700;
+}
+
+.warning li {
+    text-align: center;
+font-size: 23px;
+
+  }
+.warning h3 {
+  padding-top: 10PX;
+}
+
+
+.faq  {
+  font-size: 30px;
+}
+
+.faq-item P {
+font-size: 20PX;
+}
+
+
+
+
+
+
+
+
+
+  .worries h2,
+  .solution h2,
+  .results h2 {
+    font-size: 34px;
+ padding: 10px 60px;
+  }
+
+  /* テキスト */
+  p, li {
+    font-size: 20px;
+    line-height: 1.8;
+  }
+
+  .dm h1 { font-size: 42px; }
+  .dm h3 { font-size: 26px; }
+  .dm p  { font-size: 22px; }
+
+  /* 箇条書きと中身を横に広げる */
+  ul {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+  }
+
+  /* ビフォーアフター */
+  .result-box {
+    gap: 60px;
+  margin-bottom: 30px;
+  }
+
+.before, .after {
+ font-size: 30px;
+  width: 300px;
+  height: 400px;
+  background-color: #c2bcbc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+border-radius: 5px;
+}
+  /* CTA */
+  .btn {
+    font-size: 22px;
+    padding: 26px 60px;
+     display: inline-block;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  font-size: 19px;
+ background: linear-gradient(135deg, #d6b7f8, #cfa0ff);
+  color: #fff;
+
+  border-radius: 999px;
+
+  box-shadow: 0 5px 30px rgba(168,85,247,0.4);
+ letter-spacing: 0.04em;
+  }
+
+  .cta-last h3 {
+    font-size: 28px;
+  }
+
+  .cta-last p {
+    font-size: 25px;
+  }
+
+.shop-info {
+  padding: 60PX 10PX;
+}
+  .shop-info h2{
+  font-size: 30px;
+}
+
+.shop-info P {
+  font-size: 22px;
+}
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
